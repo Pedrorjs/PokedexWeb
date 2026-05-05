@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Pokédex</title>
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html">
+        <h1>Pokédex</h1>
+    </a>
+    <input type="text" id="search" placeholder="Buscar Pokémon..." />
+    <button id="btnFavoritos">Ver Favoritos</button>
+  </header>
+
+  <main>
+    <div id="status"></div>
+    <div id="pokemonList" class="grid"></div>
+  </main>
+
+  <footer>
+    <button id="prev">Anterior</button>
+    <button id="next">Próximo</button>
+  </footer>
+
+  <!-- Modal -->
+  <div id="modal" class="hidden">
+    <div class="modal-content">
+      <span id="close">&times;</span>
+      <div id="details"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

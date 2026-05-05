@@ -1,0 +1,83 @@
+# 🧾 Pokédex Web
+
+Uma aplicação web simples que consome a API pública de Pokémon para listar, buscar e favoritar Pokémons.
+
+## 🚀 Funcionalidades
+
+* 📋 Listagem de Pokémons com paginação
+* 🔍 Busca por nome
+* ⭐ Sistema de favoritos (salvo no navegador)
+* 🎨 Cards coloridos de acordo com o tipo
+* 📄 Modal com detalhes do Pokémon
+* ⏮️⏭️ Navegação entre páginas
+
+## 🖥️ Preview
+
+Interface simples com:
+
+* Lista em grid
+* Campo de busca
+* Botão de favoritos
+* Modal de detalhes
+
+## 📦 Tecnologias usadas
+
+* HTML5
+* CSS3
+* JavaScript (Vanilla)
+* API pública: PokéAPI
+
+## 🔗 API utilizada
+
+* https://pokeapi.co/
+
+## ▶️ Como executar o projeto
+
+1. Clone o repositório:
+
+```bash
+git clone https://github.com/Pedrorjs/PokedexWeb.git
+```
+
+2. Acesse a pasta:
+
+```bash
+cd pokedex
+```
+
+3. Abra o arquivo:
+
+```bash
+index.html
+```
+
+(ou use uma extensão como Live Server no VS Code)
+
+## 💾 Como funciona os favoritos
+
+Os Pokémons favoritos são armazenados no **localStorage** do navegador, ou seja:
+
+* Não precisa de login
+* Os dados ficam salvos localmente
+
+## 🧠 Aprendizados
+
+Este projeto aborda:
+
+* Consumo de API com `fetch`
+* Manipulação de DOM
+* Eventos em JavaScript
+* Armazenamento local (localStorage)
+* Estruturação de UI simples
+
+## ⚠️ Melhorias futuras
+
+* Adicionar loading com spinner
+* Melhorar design responsivo
+* Adicionar mais detalhes no modal
+* Filtro por tipo
+* Animações
+
+## 📄 Licença
+
+Este projeto é apenas para fins de estudo.
